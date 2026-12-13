@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Болтик · Кейсы</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="bg"></div>
+
+<header class="top" id="top" hidden>
+  <div class="brand">Болтик<span>Кейсы</span></div>
+  <nav class="tabs">
+    <button data-view="cases" class="tab active">Кейсы</button>
+    <button data-view="inv" class="tab">Инвентарь</button>
+  </nav>
+  <div class="who">
+    <div class="balance" id="balance">$0</div>
+    <img id="avatar" class="avatar" alt="">
+    <span id="uname" class="uname"></span>
+    <button class="ghost" id="logout">Выйти</button>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<div class="overlay" id="overlay" hidden></div>
+<div class="toasts" id="toasts"></div>
+
+<script src="/app.js"></script>
+</body>
+</html>
